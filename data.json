@@ -1,0 +1,95 @@
+{
+    "formations": [
+        {
+            "id": 1,
+            "titre": "Marketing Digital",
+            "description": "Formation complet en marketing digital",
+            "duree": "3 ans",
+            "places": "30",
+            "date_creation": "2026-04-19 10:00:00"
+        },
+        {
+            "id": 2,
+            "titre": "Developpement Web",
+            "description": "Formation complete en developpent veloppeur",
+            "duree": "3 ans",
+            "places": "25",
+            "date_creation": "2026-04-19 10:00:00"
+        },
+        {
+            "id": 3,
+            "titre": "Data Science",
+            "description": "Formation complete en design",
+            "duree": "2 ans",
+            "places": "20",
+            "date_creation": "2026-04-19 10:00:00",
+            "date_modification": "2026-04-17 21:28:51"
+        },
+        {
+            "id": 4,
+            "titre": "DESIGN",
+            "description": "VOUS ETES NOUVEAU ICI",
+            "duree": "3 ans",
+            "places": "60",
+            "date_creation": "2026-04-17 21:24:10"
+        },
+        {
+            "id": 5,
+            "titre": "design",
+            "description": "bienvenu",
+            "duree": "3 ans",
+            "places": "40",
+            "date_creation": "2026-04-18 15:39:28"
+        },
+        {
+            "id": 6,
+            "titre": "DESIGNE",
+            "description": "BIENVENU",
+            "duree": "3 ANS",
+            "places": "40",
+            "date_creation": "2026-04-18 19:50:34"
+        },
+        {
+            "id": 7,
+            "titre": "DESIGN",
+            "description": "DFBJCVNSDLK",
+            "duree": "5 ans",
+            "places": "23",
+            "date_creation": "2026-04-18 21:01:52"
+        },
+        {
+            "titre": "FVVVVVD",
+            "description": "FVVVD",
+            "duree": "3",
+            "places": "34",
+            "id": 8,
+            "date_creation": "2026-05-04 00:27:28"
+        }
+    ],
+    "etudiants": [
+        {
+            "id": 1,
+            "nom": "Diop",
+            "prenom": "Fatou",
+            "email": "fatou@gmail.com",
+            "telephone": "773833939",
+            "date_inscription": "2026-04-19 10:00:00"
+        },
+        {
+            "id": 2,
+            "nom": "Diop",
+            "prenom": "Ndeye",
+            "email": "ndeye@gmail.com",
+            "telephone": "773833940",
+            "date_inscription": "2026-04-19 10:00:00"
+        },
+        {
+            "id": 3,
+            "nom": "MODOU",
+            "prenom": "NIANG",
+            "email": "MODOUNIANG@GMAIL.com",
+            "telephone": "77324256",
+            "date_inscription": "2026-04-18 18:57:12"
+        }
+    ]
+}
